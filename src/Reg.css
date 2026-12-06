@@ -1,0 +1,84 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #e0e0f7, #fab2b4);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("images/junk5.avif");
+  background-size: cover;
+}
+
+/* Register form container */
+.register-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+}
+
+.register-container h1 {
+  color: #E53935;
+  margin-bottom: 0.5rem;
+}
+
+.register-container p {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+form {
+  text-align: left;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: bold;
+  color: #333;
+}
+
+form input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 2px solid #E53935;
+  border-radius: 2rem;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #4CAF50;
+}
+
+/* Buttons and link-as-button */
+button,
+a.button-like {
+  width: 100%;
+  background: #4caf68;
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-align: center;    /* Centers text inside link */
+  text-decoration: none; /* Removes underline for links */
+}
+
+button:hover,
+a.button-like:hover {
+  background: #45a049;
+  appearance:button ;
+}
